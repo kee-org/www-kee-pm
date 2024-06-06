@@ -4,9 +4,9 @@ title: Extension Permissions
 
 Kee needs a variety of permissions to help you to manage your credentials.
 
-Our position is that we will only ask for those that we require (following the principle of least privilege). However, considering the sensitive nature of the data that the extension has access to, we feel that the precise list of permissions needed is nowhere near as critical as the trust gained from the Open Source nature of our software. If you are here looking for reassurance before accepting a permissions prompt, we recommend that you have first familiarised yourself with <a href="/open-source/">why being Open Source is even more important</a> than the details on this page.
+Our position is that we will only ask for those that we require (following the principle of least privilege). However, considering the sensitive nature of the data that the extension has access to, we feel that the precise list of permissions needed is nowhere near as critical as the trust gained from the Open Source nature of our software. If you are here looking for reassurance before accepting a permissions prompt, we recommend that you have first familiarised yourself with [why being Open Source is even more important](/open-source/) than the details on this page.
 
-The necessary permissions were slightly adjusted for Kee version 3.12. <a href="/extension-permissions-mv2/">Using Kee 3.11 or earlier?</a>
+The necessary permissions were slightly adjusted for Kee version 3.12. [Using Kee 3.11 or earlier?](/extension-permissions-mv2/)
 
 ## The permissions
 
