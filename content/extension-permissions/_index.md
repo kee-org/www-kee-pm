@@ -77,21 +77,27 @@ The necessary permissions were slightly adjusted for Kee version 3.12. [Using Ke
 </tr>
 <tr>
 <td>"idle"</td>
-<td>-</td>
-<td>-</td>
+<td>?</td>
+<td>?</td>
 <td>Defer automatic updates to a time when you aren’t using your browser (8 hours maximum delay)</td>
 </tr>
 <tr>
 <td>"alarms"</td>
-<td>-</td>
-<td>-</td>
+<td>?</td>
+<td>?</td>
 <td>Allowing internal operations to occur after a delay or on a regular basis</td>
 </tr>
 <tr>
 <td>"scripting"</td>
-<td>-</td>
-<td>-</td>
+<td>?</td>
+<td>?</td>
 <td>The reliable enabling of the Kee Vault website and all the tabs that were already open when the extension is installed/updated</td>
+</tr>
+<tr>
+<td>"offscreen"</td>
+<td>?</td>
+<td>?</td>
+<td>Working around Chromium MV3 limitations that prevent DOM access for features such as copying a password to the clipboard</td>
 </tr>
 </tbody>
 </table>
@@ -175,6 +181,11 @@ In future it may be possible for some permissions to be requested during your us
 <td>"scripting"</td>
 <td>N</td>
 <td>Extension cannot function without this permission.</td>
+</tr>
+<tr>
+<td>"offscreen"</td>
+<td>N</td>
+<td>Extension cannot function without this permission (at least in Chromium based browsers).</td>
 </tr>
 </tbody>
 </table>
