@@ -8,7 +8,7 @@
         {{.Content}}
     </article>
     <h3>Latest news</h3>
-    {{ range first 1 .Data.Pages }}
+    {{ range first 1 .Pages }}
     <div class="latestTitle"><a href="{{.Permalink}}">{{.Title}}</a></div>
     <div class="latestSynopsis">{{.Params.Synopsis}}</div>
     <div class="latestDate">{{.Date.Format "2 January 2006"}}</div>
@@ -17,7 +17,7 @@
     <h3>All archived news articles</h3>
         <ul class="newsArticles">
     <!-- Ranges through content/post/*.md -->
-    {{ range .Data.Pages }}
+    {{ range .Pages }}
         <li>
             <a href="{{.Permalink}}">{{.Title}}</a> - {{.Date.Format "2 January 2006"}}
         </li>

@@ -1,0 +1,24 @@
+{{- /*
+  Open Graph, schema.org and Twitter card meta tags, written to match what
+  Hugo 0.110's embedded _internal/{opengraph,schema,twitter_cards}.html produced.
+  Newer Hugo versions changed the markup, description source and tag casing of
+  those embedded templates, which altered the site output.
+*/ -}}
+{{- $desc := "" -}}
+{{- if .IsPage -}}{{- $desc = partial "legacy-summary.html" . -}}{{- else -}}{{- with .Site.Params.description -}}{{- $desc = . -}}{{- end -}}{{- end -}}
+{{- with .Description -}}{{- $desc = . -}}{{- end -}}
+{{- $iso8601 := "2006-01-02T15:04:05-07:00" -}}
+{{- $title := partial "page-title.html" . -}}
+<meta property="og:title" content="{{ $title }}" />
+<meta property="og:description" content="{{ $desc | safeHTMLAttr | safeHTML }}" />
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}" />
+<meta property="og:url" content="{{ .Permalink }}" />{{ if .IsPage }}<meta property="article:section" content="{{ .Section }}" />
+{{ with .PublishDate }}{{ if not .IsZero }}<meta property="article:published_time" {{ .Format $iso8601 | printf "content=%q" | safeHTMLAttr }} />{{ end }}{{ end }}
+{{ with .Lastmod }}{{ if not .IsZero }}<meta property="article:modified_time" {{ .Format $iso8601 | printf "content=%q" | safeHTMLAttr }} />{{ end }}{{ end }}{{ end }}
+<meta itemprop="name" content="{{ $title }}">
+<meta itemprop="description" content="{{ if .IsPage }}{{ partial "legacy-summary.html" . | safeHTML }}{{ else }}{{ with .Site.Params.description }}{{ . }}{{ end }}{{ end }}">{{ if .IsPage }}{{ if not .PublishDate.IsZero }}<meta itemprop="datePublished" {{ .PublishDate.Format $iso8601 | printf "content=%q" | safeHTMLAttr }} />{{ end }}
+{{ if not .Lastmod.IsZero }}<meta itemprop="dateModified" {{ .Lastmod.Format $iso8601 | printf "content=%q" | safeHTMLAttr }} />{{ end }}
+<meta itemprop="wordCount" content="{{ len (findRE `\S+` (partial "legacy-plain.html" .)) }}">
+<meta itemprop="keywords" content="{{ range .Params.tags }}{{ . }},{{ end }}" />{{ end }}<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="{{ $title }}"/>
+<meta name="twitter:description" content="{{ $desc | safeHTMLAttr | safeHTML }}"/>

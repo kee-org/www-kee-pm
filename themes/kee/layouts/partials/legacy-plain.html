@@ -1,0 +1,7 @@
+{{- /*
+  Plain text of a page as produced by Hugo <= 0.110's StripHTML: newlines become
+  spaces, </p> and <br> become newlines, all other tags are removed and runs of
+  whitespace collapse to their first character. Entities are left as they are.
+*/ -}}
+{{- $s := .Content | replaceRE `\n` " " | replaceRE `</p>|<br ?/?>` "\n" | replaceRE `<[^>]*>` "" | replaceRE `(\s)\s+` "$1" -}}
+{{- return $s -}}

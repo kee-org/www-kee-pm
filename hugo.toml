@@ -1,0 +1,20 @@
+baseURL = "https://www.kee.pm/"
+locale = "en-us"
+title = "Kee Vault Ltd"
+theme = "kee"
+# Auto-generated page titles (from file names) were capitalised this way before Hugo 0.1xx changed the AP-style behaviour
+titleCaseStyle = "firstupper"
+
+[permalinks]
+  news = "/:year/:month/:day/:slug/"
+
+# Content is mostly raw HTML (front matter `markup: HTML`) plus some Markdown.
+[security]
+  allowContent = ['^text/html$', '^text/markdown$']
+
+# Hugo >= 0.123 resolves in-page links such as (#anchor) to absolute page paths
+# through its embedded link/image render hooks. Keep the links exactly as authored.
+[markup.goldmark.renderHooks.link]
+  useEmbedded = 'never'
+[markup.goldmark.renderHooks.image]
+  useEmbedded = 'never'
