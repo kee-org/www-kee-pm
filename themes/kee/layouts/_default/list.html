@@ -1,5 +1,5 @@
 {{ define "main" }}
-<h1>{{.Title}}</h1>
+<h1>{{ partial "page-title.html" . }}</h1>
   <article class="">
     {{ .Content }}
   </article>

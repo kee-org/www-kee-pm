@@ -1,0 +1,18 @@
+{{- /*
+  Reproduces the page summary used by Hugo <= 0.110: the plain text as-is when
+  it has at most 70 words, otherwise the text up to the end of the 70th word,
+  extended to the first sentence terminator (. ? ! or a newline) that follows
+  it. Hugo's current .Summary is longer (it runs to the end of the paragraph),
+  which would change the og:, twitter: and schema description meta tags.
+*/ -}}
+{{- $max := 70 -}}
+{{- $plain := strings.TrimLeft " \n\t" (partial "legacy-plain.html" .) -}}
+{{- if le (len (findRE `\S+` $plain)) $max -}}
+  {{- return (strings.TrimSpace $plain) -}}
+{{- end -}}
+{{- $head := index (findRE (printf `^(?s:\s*\S+\s+){%d}\S+` (sub $max 1)) $plain 1) 0 -}}
+{{- $rest := strings.TrimPrefix $head $plain -}}
+{{- with findRE `^[^.?!\n]*[.?!\n]` $rest 1 -}}
+  {{- return (print $head (strings.TrimSuffix "\n" (index . 0))) -}}
+{{- end -}}
+{{- return (print $head $rest) -}}
