@@ -1,6 +1,0 @@
-{{- /*
-  Page title as shown by Hugo <= 0.110. Taxonomy term pages are titled with the
-  term exactly as authored (e.g. "keefox"); newer Hugo capitalises it.
-*/ -}}
-{{- if eq .Kind "term" -}}{{- return .Data.Term -}}{{- end -}}
-{{- return .Title -}}
