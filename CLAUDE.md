@@ -6,11 +6,11 @@ This is the static marketing/info website for **Kee Vault Ltd** (https://www.kee
 
 | Path | Purpose |
 |---|---|
-| `hugo.toml` | Hugo site config: baseURL, `locale`, title, `theme = "kee"`, permalink rule for `news` (`/:year/:month/:day/:slug/`), `[security] allowContent` (required for the raw-HTML `markup: HTML` content), `titleCaseStyle = "firstupper"`, and Goldmark render-hook settings. Several of these exist only to keep output identical to what Hugo 0.110 produced; see the comments in the file. |
+| `hugo.toml` | Hugo site config: baseURL, `locale`, title, `theme = "kee"`, permalink rule for `news` (`/:year/:month/:day/:slug/`), `[security] allowContent` (required for the raw-HTML `markup: HTML` content), `titleCaseStyle = "firstupper"`, and Goldmark render-hook settings. Some of these exist only to keep output close to what Hugo 0.110 produced; see the comments in the file. |
 | `netlify.toml` | Netlify build commands (`hugo`, or `hugo --baseURL $DEPLOY_PRIME_URL` for previews), `HUGO_VERSION` (pinned in `[build.environment]`), `HUGO_ENV=production` in production, and security headers including a **strict Content-Security-Policy**. |
 | `themes/kee/` | The only theme, local to this repo (not a submodule). All templates live here; the root `layouts/` is empty. |
 | `themes/kee/layouts/_default/baseof.html` | Base template: `<head>`, favicons, robots meta, CSS, Matomo analytics + `rid.js`, reCAPTCHA (only on pages with `recaptcha: true`), header, footer. |
-| `themes/kee/layouts/partials/legacy-*.html`, `page-title.html` | Local re-implementation of the Open Graph / schema.org / Twitter card meta tags (previously Hugo's `_internal/opengraph.html`, `schema.html`, `twitter_cards.html`, whose output changed in newer Hugo) and of the Hugo 0.110 summary, plain-text and word-count behaviour they relied on. Keeps the generated HTML byte-identical to the pre-upgrade site. |
+| `themes/kee/layouts/partials/` | `header.html` and `footer.html`. Open Graph, schema.org and Twitter card meta tags come from Hugo's embedded partials (`opengraph.html`, `schema.html`, `twitter_cards.html`) called from `baseof.html`. |
 | `themes/kee/layouts/{index,404}.html`, `_default/{list,single}.html`, `news/{list,single}.html` | Page templates. `news/list.html` lists the archived news articles. |
 | `themes/kee/layouts/shortcodes/` | `highlight` (icon + text box, **overrides Hugo's built-in `highlight` shortcode**), `inline-svg`, `rawhtml`, `appLinks`. |
 | `svg/` | SVG icons read at build time by `highlight` and `inline-svg` via `readFile "svg/<name>.svg"` (path relative to the project root). |
@@ -43,7 +43,7 @@ HUGO_ENV=production hugo            # production build into public/
 
 Netlify uses the Hugo version set by `HUGO_VERSION` in `[build.environment]` of `netlify.toml` (currently 0.172.2); keep it in step with the version you test locally and with `min_version` in `themes/kee/theme.toml`. `.hugo_build.lock` is a build artefact and is git-ignored.
 
-To check that a change has not altered the site, build before and after into separate directories (`hugo -d <dir>`) with `HUGO_ENV=production` and compare them with `diff -r`. Expect differences only in the `generator` meta tag and in anything you changed on purpose. Known remaining differences against the Hugo 0.110 output: Hugo's own RSS (`index.xml`) and sitemap formatting/ordering and RSS item descriptions, tag-term titles in the RSS feeds, whitespace in the rendered table on `/keevault/tos/`, and the hidden `wordCount` meta on `/keevault/delete-account/`.
+To check that a change has not altered the site, build before and after into separate directories (`hugo -d <dir>`) with `HUGO_ENV=production` and compare them with `diff -r`. Expect differences only in anything you changed on purpose. Known differences against the Hugo 0.110 output (all accepted): the `generator` meta tag; the Open Graph / schema.org / Twitter card meta tags (the embedded partials of newer Hugo emit different markup and now fill in `description` from the page summary); RSS (`index.xml`) and sitemap formatting, ordering and item descriptions; whitespace; and taxonomy term pages (`/tags/<term>/`), whose title and `<h1>` are now capitalised (e.g. `Keefox`, previously `keefox`). Page body content, links, URLs and inline scripts are otherwise unchanged.
 
 ## Git
 
