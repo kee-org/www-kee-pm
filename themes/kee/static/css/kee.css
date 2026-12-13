@@ -331,3 +331,10 @@ div.vault_button.upgrade {
   font-size:13px;
 }
 }
+
+.hero-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 15px;
+}

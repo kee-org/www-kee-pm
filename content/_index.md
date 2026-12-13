@@ -8,9 +8,11 @@ markup: HTML
   border: 1px solid #1a466b;
   border-radius: 5px;
   box-shadow: 2px 2px 3px #1a466b;
-  margin-bottom: 15px;">NEW: <span class="text-danger" >iOS app now available!</span> All existing benefits of Kee Vault with added support for TouchId/FaceId and auto-fill into other apps and websites. <a href="https://apps.apple.com/us/app/kee-vault/id1640663427">Get it now on the App Store</a></p>
+  margin-bottom: 15px;">NEW: <span class="text-danger" >Kee Vault 2 is now available on the web!</span> A faster, more modern app that works the same way on all your devices and is free to use on a single device. <a href="https://keevault.pm">Load the new web app</a></p>
 
 <p class="headline">Save time and hassle, sign in easily to the websites you use every day and never go through another password reset procedure.</p>
+
+<img class="hero-image" src="/images/kee-vault-devices.webp" width="1600" height="733" alt="Kee Vault on a phone, a laptop and a tablet">
 
 <h2>Kee Vault</h2>
 
@@ -25,27 +27,27 @@ markup: HTML
 
 {{% appLinks %}}
 
-<h3>Versions</h3>
+<h3>One app for all your devices</h3>
 
-<p>Version 2 is available for free on Android and iOS devices and comes with new benefits such as biometric (fingerprint/face) sign-in and auto-fill support on those devices.</p>
+<p>Kee Vault 2 now runs in any modern web browser at <a href="https://keevault.pm">https://keevault.pm</a> as well as on Android and iOS, so it looks and works the same wherever you use it. It replaces the original Kee Vault web app and brings faster loading and saving, a more modern design, import from many other password managers and the option to clear copied passwords from your clipboard automatically.</p>
 
-<p>Version 1 (web app) works on all devices and can be accessed from anywhere at <a href="https://keevault.pm">https://keevault.pm</a>.</p>
+<p>Kee Vault is free to use on a single device, as long as you take care of your own backups. Become a Supporter to securely sync your passwords across as many devices as you want, with automatic encrypted backups. Our <a href="/pricing">pricing promise</a> explains how we can offer both.</p>
 
-<p>You can mix and match between both versions seamlessly and rest assured that both use the latest secure encryption technology. Version 2 is simply an upgraded version and a way for us to donate our software to those that can’t pay for a subscription, as per our <a href="/pricing">pricing promise</a>.</p>
+<p>There’s a comparison of the free and Supporter features, and of the web and Android/iOS apps, on our <a href="/features">features</a> page.</p>
 
-<p>There’s a comparison of the main differences between the two versions at the bottom of our <a href="/features">features</a> page.</p>
-
-<p>Start securing your online world now! <strong>Register for a 30 day free trial using the Android, iOS or web app.</strong></p>
+<p>Start securing your online world now! <strong>Use Kee Vault for free on one device, or register for a 30 day free trial of the Supporter subscription using the Android, iOS or web app.</strong></p>
 
 {{% appLinks %}}
 
 <h2>Kee browser extension</h2>
 
-<p>Our free open source browser extension.</p>
+<p>Our free open source browser extension, for use with Kee Vault or KeePass Password Safe 2.</p>
 
 <div class="highlights">
 {{% highlight clock %}}Secure and automatic login to all your favourite websites{{%/highlight%}}
 {{% highlight shield-alt %}}<a href="/open-source">Open Source</a> with no adverts{{%/highlight%}}
+{{% highlight window-restore %}}Your matching passwords are shown in Kee’s own popup window, securely isolated from the web page you’re viewing{{%/highlight%}}
+{{% highlight key %}}Create strong and unique passwords that follow each website’s password rules{{%/highlight%}}
 </div>
 
 <p>Download for:</p>
@@ -65,11 +67,13 @@ markup: HTML
 
 <h2>KeePass Password Safe 2 plugin</h2>
 
-<p>As well as working with the Kee Vault multi-device service, the Kee browser extension can link with KeePass Password Safe 2 if you download and install it and the required KeePassRPC.plgx plugin. All the steps and links you need to do this are <a href="https://forum.kee.pm/t/installing-kee-instructions/23">available on the community forum</a>.</p>
+<p>As well as working with Kee Vault, the Kee browser extension can link with KeePass Password Safe 2 if you download and install it and the required KeePassRPC.plgx plugin. All the steps and links you need to do this are <a href="https://forum.kee.pm/t/installing-kee-instructions/23">available on the community forum</a>.</p>
 
-<p>If you subscribe to our Kee Vault subscription you can even connect your Kee browser extension to both Kee Vault and KeePass Password Safe at the same time.</p>
+<p>Kee version 4.2 and later require KeePassRPC 2.1.0 or newer, which includes important security fixes, so make sure you have upgraded the plugin.</p>
 
-<h2>5 star average rating from Kee’s 50,000 regular users</h2>
+<p>Looking for something simpler? Kee Vault needs no desktop software, plugin or pairing codes: the Kee browser extension connects to the web app automatically, and the same Vault works on your phone with biometric sign-in and auto-fill.</p>
+
+<h2>5 star average rating from Kee’s 100,000 regular users</h2>
 
 <p>There is a small selection below of the over 1000 positive reviews that have been written by Kee users.</p>
 
