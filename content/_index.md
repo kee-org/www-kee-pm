@@ -61,9 +61,13 @@ markup: HTML
         <a class="btn btn-success btn-large" href="https://chrome.google.com/webstore/detail/kee/mmhlniccooihdimnnjhamobppdhaolme" target="_blank">
         {{% inline-svg chrome %}} Google Chrome</a>
     </div>
+    <div class="vault_button">
+        <a class="btn btn-success btn-large" href="https://microsoftedge.microsoft.com/addons/detail/kee-password-manager/amfjccmjojpjginicahekljnhhjemjec?hl=en-US" target="_blank">
+        {{% inline-svg edge %}} Microsoft Edge</a>
+    </div>
 </div>
 
-<p>There is also a version available in the Microsoft Edge extension store which we have officially published. Unfortunately, a Microsoft bug has prevented us from keeping this up to date in the same way that we do with other browsers. We’re hopeful that one day they will listen to us and fix the problem but until then we can’t recommend the use of a browser that forces its users to use outdated security software.</p>
+<!-- <p>There is also a version available in the Microsoft Edge extension store which we have officially published. Unfortunately, a Microsoft bug has prevented us from keeping this up to date in the same way that we do with other browsers. We’re hopeful that one day they will listen to us and fix the problem but until then we can’t recommend the use of a browser that forces its users to use outdated security software.</p> -->
 
 <h2>KeePass Password Safe 2 plugin</h2>
 

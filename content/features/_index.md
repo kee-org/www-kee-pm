@@ -90,7 +90,12 @@ markup: HTML
         <td><span class="tickblue">✔</span></td>
       </tr>
       <tr>
-        <td><div class="feature-title">Automatic clipboard clearing</div><div class="feature-description">Copied passwords and codes can be cleared from your clipboard automatically after a short time (not available on iOS).</div></td>
+        <td><div class="feature-title">Automatic clipboard clearing</div><div class="feature-description">Copied passwords and codes can be cleared from your clipboard automatically after a short time.</div></td>
+        <td><span class="tickblue">✔</span></td>
+        <td><span class="tickblue">✔</span></td>
+      </tr>
+      <tr>
+        <td><div class="feature-title">Automatic idle locking</div><div class="feature-description">Configure if and how quickly you want the app to lock itself when you stop using it.</div></td>
         <td><span class="tickblue">✔</span></td>
         <td><span class="tickblue">✔</span></td>
       </tr>
