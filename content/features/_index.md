@@ -4,7 +4,7 @@ markup: HTML
 ---
 
 <p>You remember one password and Kee Vault remembers the rest, securely and simply!</p>
-<p>We hope you’ll want to become a supporter with a small annual contribution but whether you do that or use the free Android/iOS version of our app our <a href="/pricing">fair pricing promise</a> always applies.</p>
+<p>We hope you’ll want to become a supporter with a small annual contribution but whether you do that or use the free version of our app our <a href="/pricing">fair pricing promise</a> always applies.</p>
 
 <div class="comparison">
   <table>
@@ -12,7 +12,7 @@ markup: HTML
       <tr>
         <th class="tl"></th>
         <th class="compare-heading">
-          Free app
+          Free
         </th>
         <th class="compare-heading">
           Supporter
@@ -61,11 +61,16 @@ markup: HTML
       </tr>
       <tr>
         <td><div class="feature-title">Desktop web browser integration</div><div class="feature-description">Automatically fill and save passwords for each website using the Kee browser extension.</div></td>
+        <td><span class="tickblue">✔</span></td>
+        <td><span class="tickblue">✔</span></td>
+      </tr>
+      <tr>
+        <td><div class="feature-title">Use Kee Vault and KeePass together</div><div class="feature-description">Connect the Kee browser extension to both Kee Vault and KeePass Password Safe at the same time.</div></td>
         <td><span class="tickblue">-</span></td>
         <td><span class="tickblue">✔</span></td>
       </tr>
       <tr>
-        <td><div class="feature-title">Use any modern device or web browser</div><div class="feature-description">Including Windows, Mac, iOS, Android, Linux and others. Use as many devices as you want.</div></td>
+        <td><div class="feature-title">Use all your devices</div><div class="feature-description">Access your passwords on as many devices as you want, including Windows, Mac, iOS, Android, Linux and others, automatically synchronised.</div></td>
         <td><span class="tickblue">-</span></td>
         <td><span class="tickblue">✔</span></td>
       </tr>
@@ -81,6 +86,16 @@ markup: HTML
       </tr>
       <tr>
         <td><div class="feature-title">Generate strong passwords</div><div class="feature-description">Every password you use should be long and complicated; because Kee Vault remembers them for you, it can create very long and highly secure passwords for you.</div></td>
+        <td><span class="tickblue">✔</span></td>
+        <td><span class="tickblue">✔</span></td>
+      </tr>
+      <tr>
+        <td><div class="feature-title">Automatic clipboard clearing</div><div class="feature-description">Copied passwords and codes can be cleared from your clipboard automatically after a short time.</div></td>
+        <td><span class="tickblue">✔</span></td>
+        <td><span class="tickblue">✔</span></td>
+      </tr>
+      <tr>
+        <td><div class="feature-title">Automatic idle locking</div><div class="feature-description">Configure if and how quickly you want the app to lock itself when you stop using it.</div></td>
         <td><span class="tickblue">✔</span></td>
         <td><span class="tickblue">✔</span></td>
       </tr>
@@ -110,7 +125,7 @@ markup: HTML
         <td><span class="tickblue">✔</span></td>
       </tr>
       <tr>
-        <td><div class="feature-title">Import from your old password manager</div><div class="feature-description">Including fully encrypted import from "KDBX" files. Other password managers may be supported but this varies between Kee Vault v1 and v2.</div></td>
+        <td><div class="feature-title">Import from your old password manager</div><div class="feature-description">Import directly from many other password managers, or from CSV files and fully encrypted "KDBX" files.</div></td>
         <td><span class="tickblue">✔</span></td>
         <td><span class="tickblue">✔</span></td>
       </tr>
@@ -142,7 +157,7 @@ markup: HTML
   </table>
 </div>
 
-<p style="text-align: center; padding-top:10px">Secure your online world now! <strong>Register for a 30 day free trial using the Android, iOS or web app.</strong></p>
+<p style="text-align: center; padding-top:10px">Secure your online world now! <strong>Use Kee Vault for free on one device, or register for a 30 day free trial using the Android, iOS or web app.</strong></p>
 
 {{% appLinks %}}
 
@@ -152,35 +167,30 @@ markup: HTML
       <tr>
         <th class="tl"></th>
         <th class="compare-heading">
-          Version 1
+          Web
         </th>
         <th class="compare-heading">
-          Version 2
+          Android/iOS
         </th>
       </tr>
       <tr>
-        <th class="comparison-intro">Notable differences between Kee Vault versions</th>
+        <th class="comparison-intro">Notable differences between the Kee Vault apps</th>
         <th class="price-info">
-          <div>Web app</div>
+          <div>Any modern browser</div>
         </th>
         <th class="price-info">
-          <div>Android/iOS</div>
+          <div>Phones and tablets</div>
         </th>
       </tr>
     </thead>
     <tbody>
       <tr class="compare-row">
-        <td><div class="feature-title">Register for a Kee Vault Supporter subscription account</div></td>
+        <td><div class="feature-title">Connects with the Kee browser extension for website auto-fill on desktop (Windows, Mac, etc.)</div></td>
         <td><span class="tickblue">✔</span></td>
-        <td><span class="tickblue">✔</span></td>
-      </tr>
-      <tr>
-        <td><div class="feature-title">Works both with and without a paid Kee Vault subscription</td>
         <td><span class="tickblue">-</span></td>
-        <td><span class="tickblue">✔</span></td>
       </tr>
       <tr>
-        <td><div class="feature-title">Change Kee Vault account password</div></td>
+        <td><div class="feature-title">Installable on desktop computers, laptops and other devices</div></td>
         <td><span class="tickblue">✔</span></td>
         <td><span class="tickblue">-</span></td>
       </tr>
@@ -195,34 +205,14 @@ markup: HTML
         <td><span class="tickblue">✔</span></td>
       </tr>
       <tr>
-        <td><div class="feature-title">Connects with the Kee browser extension for website auto-fill on desktop (Windows, Mac, etc.)</div></td>
-        <td><span class="tickblue">✔</span></td>
+        <td><div class="feature-title">Quickly add OTPs by scanning the QR code with your camera</div><div class="feature-description">On the web you can import the QR code from an image instead.</div></td>
         <td><span class="tickblue">-</span></td>
-      </tr>
-      <tr>
-        <td><div class="feature-title">Installable on desktop computers, laptops and other devices</div></td>
-        <td><span class="tickblue">✔</span></td>
-        <td><span class="tickblue">-</span></td>
-      </tr>
-      <tr>
-        <td><div class="feature-title">Quickly add OTPs by scanning the QR code with your camera</div></td>
-        <td><span class="tickblue">-</span></td>
-        <td><span class="tickblue">✔</span></td>
-      </tr>
-      <tr>
-        <td><div class="feature-title">Send us a secure message about your account</div></td>
-        <td><span class="tickblue">✔</span></td>
-        <td><span class="tickblue">-</span></td>
-      </tr>
-      <tr>
-        <td><div class="feature-title">Import from your old password manager</div><div class="feature-description">version 1 supports more data sources.</div></td>
-        <td><span class="tickblue">✔</span></td>
         <td><span class="tickblue">✔</span></td>
       </tr>
       <tr class="bottom-plan-names">
         <td class="tl"></td>
         <td class="compare-heading">
-          Web app
+          Web
         </td>
         <td class="compare-heading">
           Android/iOS
@@ -232,6 +222,6 @@ markup: HTML
   </table>
 </div>
 
-<p style="text-align: center; padding-top:10px">Subscribers to the Kee Vault Supporter plan get access to both versions so register using the web app now, or you can try out the free Android/iOS app and then follow the sign-up links within the app to sign up later using your Google Play or Apple account.</p>
+<p style="text-align: center; padding-top:10px">Apart from these differences, Kee Vault works the same way on every device. Supporters can use the web and Android/iOS apps together on as many devices as they like, so register using the web app now, or start with the free version on any device and follow the sign-up links within the app when you’re ready (on Android and iOS you can easily subscribe using your Google Play or Apple account).</p>
 
 {{% appLinks %}}

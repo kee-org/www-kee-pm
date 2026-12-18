@@ -140,6 +140,9 @@ div.highlights + p {
   justify-content: center;
   margin-bottom: 15px;
 }
+.extensionDownloads {
+  flex-wrap: wrap;
+}
 .appGetButtons {
   gap: 20px;
   margin-top: 20px;
@@ -330,4 +333,11 @@ div.vault_button.upgrade {
   .compare-heading {
   font-size:13px;
 }
+}
+
+.hero-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 15px;
 }
